@@ -9,7 +9,7 @@ article: false
   desc="鸽了鸽了咕咕咕咕咕咕"
   url="https://blog.mofuc.cn"
   logo="https://blog.mofuc.cn/zb_users/upload/2024/10/20241025183536172985253620223.jpg"
-  preview="https://blog.mofuc.cn/zb_users/upload/2025/10/20251003225945175950358536895.png"
+  preview="https://files.seeusercontent.com/2026/12/14/x9cT/pasted-image-1797235016003.webp"
 />
 <SiteInfo
   name="NetGo"
