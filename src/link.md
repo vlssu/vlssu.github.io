@@ -44,8 +44,15 @@ article: false
   name="冰凌"
   desc="不要温和的走进那个良夜。"
   logo="https://avatars.githubusercontent.com/u/34296329"
-  url="https://icewk.org/"
-  preview="https://icewk.org/_next/static/media/icewk_web.0b579282.webp"
+  url="https://sunnyquan.com"
+  preview="https://yourimageshare.com/ib/hTG9ykuX1k.png"
+/>
+<SiteInfo
+  name="Wapriaily"
+  desc="目之所及皆是回忆，心之所想皆是过往，眼之所看皆是遗憾"
+  logo="https://blog.wapriaily.com/image/wapriaily.jpg"
+  url="https://blog.wapriaily.com/"
+  preview="https://yourimageshare.com/ib/Mmvs62ZyWQ.png"
 />
 
 ## 更多
