@@ -36,20 +36,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: 设置 Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
+      # package.json 的 packageManager 字段锁定 Yarn 版本；
+      # 不要用 `yarn set version stable`，否则 Yarn 会随 stable 标签漂移并改写 lockfile，
+      # 在 CI 的 immutable 安装下导致 YN0028 失败。
       - name: 安装依赖
         run: |
           corepack enable
-          yarn set version stable
-          yarn
+          yarn install --immutable
 
       - name: 构建文档
         env:
@@ -65,12 +67,11 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./src/.vuepress/dist
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
-          # Upload entire repository
           path: './src/.vuepress/dist'
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
