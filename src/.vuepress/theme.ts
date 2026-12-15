@@ -153,11 +153,6 @@ export default hopeTheme({
 
   // 在这里配置主题提供的插件
   plugins: {
-    // rc.111 的 active-header-links 会在滚动时清空 URL hash，进而再次触发滚动，
-    // 在宽屏下表现为页面在 # 标题之间来回滑动（上游 issue #5528）。
-    // 关闭它可停止该循环，代价是右侧目录不再自动高亮当前标题。
-    activeHeaderLinks: false,
-
     blog: true,
 
     // 启用之前需安装 @waline/client
